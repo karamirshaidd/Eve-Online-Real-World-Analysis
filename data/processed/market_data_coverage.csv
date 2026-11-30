@@ -1,0 +1,4 @@
+asset,observations,first_date,last_date,missing_close
+SPY,5804,2003-11-03,2026-11-27,0
+BTC-USD,4457,2014-09-17,2026-11-30,0
+ETH-USD,3308,2017-11-09,2026-11-30,0
